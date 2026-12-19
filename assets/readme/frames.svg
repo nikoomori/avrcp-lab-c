@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 430" width="1200" height="430" role="img" aria-labelledby="title desc">
+<title id="title">AVRCP · PLAY 按键的两次事务</title>
+<desc id="desc">播放按下、接受应答、播放松开、接受应答，各帧均为 8 字节。橘红色标注 AVCTP 首字节、应答码及按键状态。</desc>
+<rect width="1200" height="430" fill="#faf8f2"/>
+<g font-family="Consolas,Menlo,monospace">
+  <text x="58" y="65" font-size="39" font-weight="bold" fill="#132e43">PLAY / PASS THROUGH</text>
+  <text x="1140" y="64" text-anchor="end" font-size="26" fill="#425761">AVCTP + AV/C · 8 bytes</text>
+  <g fill="#63737b" font-size="20">
+   <text x="58" y="113">EVENT</text><text x="303" y="113">HDR</text>
+   <text x="415" y="113">PROFILE</text><text x="639" y="113">CODE</text>
+   <text x="751" y="113">PANEL</text><text x="863" y="113">OP</text>
+   <text x="975" y="113">KEY</text><text x="1087" y="113">LEN</text>
+  </g>
+  <path d="M58 123H1140 M58 262H1140" stroke="#c4c7c2" stroke-width="2"/>
+  <g font-size="37" font-weight="bold">
+<text x="58" y="169" font-size="29" font-weight="bold" fill="#16324a">PRESS</text>
+<text x="303" y="169" fill="#9c3a25">00</text>
+<text x="415" y="169" fill="#1f3748">11</text>
+<text x="527" y="169" fill="#1f3748">0E</text>
+<text x="639" y="169" fill="#9c3a25">00</text>
+<text x="751" y="169" fill="#1f3748">48</text>
+<text x="863" y="169" fill="#1f3748">7C</text>
+<text x="975" y="169" fill="#9c3a25">44</text>
+<text x="1087" y="169" fill="#1f3748">00</text>
+<text x="58" y="231" font-size="29" font-weight="bold" fill="#177065">ACCEPT</text>
+<text x="303" y="231" fill="#9c3a25">02</text>
+<text x="415" y="231" fill="#1f3748">11</text>
+<text x="527" y="231" fill="#1f3748">0E</text>
+<text x="639" y="231" fill="#9c3a25">09</text>
+<text x="751" y="231" fill="#1f3748">48</text>
+<text x="863" y="231" fill="#1f3748">7C</text>
+<text x="975" y="231" fill="#9c3a25">44</text>
+<text x="1087" y="231" fill="#1f3748">00</text>
+<text x="58" y="304" font-size="29" font-weight="bold" fill="#16324a">RELEASE</text>
+<text x="303" y="304" fill="#9c3a25">10</text>
+<text x="415" y="304" fill="#1f3748">11</text>
+<text x="527" y="304" fill="#1f3748">0E</text>
+<text x="639" y="304" fill="#9c3a25">00</text>
+<text x="751" y="304" fill="#1f3748">48</text>
+<text x="863" y="304" fill="#1f3748">7C</text>
+<text x="975" y="304" fill="#9c3a25">C4</text>
+<text x="1087" y="304" fill="#1f3748">00</text>
+<text x="58" y="366" font-size="29" font-weight="bold" fill="#177065">ACCEPT</text>
+<text x="303" y="366" fill="#9c3a25">12</text>
+<text x="415" y="366" fill="#1f3748">11</text>
+<text x="527" y="366" fill="#1f3748">0E</text>
+<text x="639" y="366" fill="#9c3a25">09</text>
+<text x="751" y="366" fill="#1f3748">48</text>
+<text x="863" y="366" fill="#1f3748">7C</text>
+<text x="975" y="366" fill="#9c3a25">C4</text>
+<text x="1087" y="366" fill="#1f3748">00</text>
+  </g>
+</g>
+</svg>

@@ -1,0 +1,13 @@
+/build*/
+/out/
+*.exe
+*.o
+*.obj
+*.pdb
+*.ilk
+*.lib
+*.a
+*.dSYM/
+.vs/
+.vscode/
+.DS_Store
